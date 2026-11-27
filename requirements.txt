@@ -1,0 +1,10 @@
+streamlit
+python-dotenv
+pandas
+openpyxl
+scikit-learn
+faiss-cpu
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-openai
